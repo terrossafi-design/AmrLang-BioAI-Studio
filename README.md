@@ -4,8 +4,10 @@
   <a href="https://opensource.org"><kbd><b>⚖️ License: Apache 2.0</b></kbd></a>&nbsp;
   <a href="#architecture"><kbd><b>🧬 4-Layer Biomimetic AI</b></kbd></a>&nbsp;
   <a href="#amrlang"><kbd><b>🌐 AmrLang: AR | FR | EN</b></kbd></a>&nbsp;
-  <a href="#cluster"><kbd><b>🖥️ GPU Cluster: Colab | RunPod | Local</b></kbd></a>
+  <a href="#cluster"><kbd><b>🖥️ GPU Cluster: Colab | RunPod | Local</b></kbd></a>&nbsp;
+  <a href="https://doi.org/10.5281/zenodo.25692966"><kbd><b>🎓 DOI: 10.5281/zenodo.25692966</b></kbd></a>
 </p>
+
 
 
 
