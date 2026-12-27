@@ -1,0 +1,22 @@
+{
+  "title": "AmrLang Bio-AI: A Four-Layer Biomimetic, Instinctive & Causal AI Architecture",
+  "upload_type": "software",
+  "description": "A lightweight, energy-efficient, and hallucination-resistant AI framework bridging molecular genetics (AmrDNA), primordial swarm reflexes (Instinct), computational & cosmological modeling (Al-Khawarizmi, Al-Kindi, CosmoMath IA), 3D modeling (Al-Jazari), distributed GPU media synthesis (Richa), and causal verification (Al-Razi).",
+  "creators": [
+    {
+      "name": "Errossafi, Tarik",
+      "affiliation": "Casablanca, Morocco"
+    }
+  ],
+  "keywords": [
+    "AmrLang",
+    "Bio-AI",
+    "Biomimetic AI",
+    "Causal Inference",
+    "CosmoMath IA",
+    "Fine-Tuning",
+    "Distributed GPU Orchestration",
+    "Arabic NLP"
+  ],
+  "license": "Apache-2.0"
+}
